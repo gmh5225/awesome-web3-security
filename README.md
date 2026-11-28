@@ -482,6 +482,7 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://github.com/Giulio2002/gevm [Blazingly fast EVM implementation written in Golang]
 - https://github.com/fukaoi/smart-token-tool [SPL Token/ NFT issue tool on solana]
 - https://github.com/cryptoloutre/solana-tools [A bunch of tools to help people in the Solana ecosystem]
+- https://github.com/sonnyman2014/solana-rent-rug-shield-mcp [Solana 12-layer Token-2022 rug scanner, inner-CPI tx drain simulator, swap terminal (rentandrugshield.com/trade.html), and empty ATA rent scanner]
 - https://github.com/costa-group/EthIR [A framework for high-level Analysis of Ethereum Bytecode]
 - https://github.com/warp-id/solana-trading-bot [Solana Trading Bot]
 - https://github.com/0xKoda/llevm [Talk with EVM Bytecode using webLLM]
