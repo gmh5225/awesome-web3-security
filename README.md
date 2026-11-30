@@ -420,7 +420,6 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://github.com/mevdao-org/eip-7702-delegation-checker-revoker [EIP-7702 delegation scanner (0xef0100 check) and sponsored Type-4 zero-address revocation CLI, multi-chain, MIT]
 - https://github.com/cryptostrapon/crypto-scam-glossary [Open glossary of crypto scam vectors, with mechanics, red flags and recovery steps]
 
-
 ## Development
 ### Smart Contract Templates
 - https://github.com/mattstam/solidity-template [Solidity Template]
