@@ -345,6 +345,7 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://www.npmjs.com/package/@quicknode/mcp [Quicknode MCP — provision and manage Solana endpoints via natural language]
 - https://github.com/PraneshASP/foundry-mcp-server [foundry mcp]
 - https://github.com/strangelove-ventures/web3-mcp [MCP server for multi-chain RPC: Solana, Ethereum, THORChain, XRP, TON, Cardano, UTXO chains]
+- https://github.com/IMBAwallet/agent-mcp [IMBA Wallet Agent MCP — MIT keyless docs & Ed25519 prepaid spend MCP for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints]
 
 ## 3D / Games
 ### 3D Graphics
