@@ -345,6 +345,8 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://www.npmjs.com/package/@quicknode/mcp [Quicknode MCP — provision and manage Solana endpoints via natural language]
 - https://github.com/PraneshASP/foundry-mcp-server [foundry mcp]
 - https://github.com/strangelove-ventures/web3-mcp [MCP server for multi-chain RPC: Solana, Ethereum, THORChain, XRP, TON, Cardano, UTXO chains]
+- https://x402.fored.id/mcp [OLEG x402 Security & Web3 Audit MCP — 172 pay-per-call Base USDC (x402 v2) + 171 free sample audit tools covering Solidity gas/reentrancy/ERC-4626/UUPS, EIP-712 permits, EVM/Solana token risk, DeFi TVL/liquidity, DNS/TLS, and DevSecOps]
+- https://github.com/foredstudio/mcp-pulse [MCP Pulse — open-source Rust MCP security, policy-enforcement, and observability proxy for AI agents]
 
 ## 3D / Games
 ### 3D Graphics
