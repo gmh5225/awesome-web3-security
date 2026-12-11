@@ -686,6 +686,7 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://github.com/Ackee-Blockchain/trident [Rust-based framework to Fuzz Solana programs, designed to help you ship secure code]
 - https://github.com/Ackee-Blockchain/wake [Wake is a Python-based Solidity development and testing framework with built-in vulnerability detectors]
 - https://github.com/numencyber/Move_Security_Course [Move Security]
+- https://autocatsol.com [AutoCat — free browser desk for Solana token risk: a 3-second rug check with an S-F grade, bundle and sniper X-ray, dev-exit tracking, holder cluster maps and a paper trading arena; no sign-up or wallet connection]
 
 ## DeFi Topics
 ### Stablecoin
