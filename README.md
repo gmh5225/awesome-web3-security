@@ -345,6 +345,7 @@ npx skills add https://github.com/gmh5225/awesome-web3-security --skill solana-s
 - https://www.npmjs.com/package/@quicknode/mcp [Quicknode MCP — provision and manage Solana endpoints via natural language]
 - https://github.com/PraneshASP/foundry-mcp-server [foundry mcp]
 - https://github.com/strangelove-ventures/web3-mcp [MCP server for multi-chain RPC: Solana, Ethereum, THORChain, XRP, TON, Cardano, UTXO chains]
+- https://github.com/idioma/txguard [TxGuard — pre-sign transaction firewall, EIP-712 checker & honeypot detector MCP server for 10 EVM chains + Solana (free verdicts, x402 signed reports)]
 
 ## 3D / Games
 ### 3D Graphics
